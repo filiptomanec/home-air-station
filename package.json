@@ -54,6 +54,7 @@
     "react-router-dom": "^6.18.0"
   },
   "overrides": {
-    "websocket-driver": "^0.8.3"
+    "websocket-driver": "^0.8.3",
+    "webpack-dev-middleware": "^7.4.6"
   }
 }
